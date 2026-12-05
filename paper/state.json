@@ -4,38 +4,38 @@
     {
       "ticker": "SPY",
       "idea": "Segui la tendenza",
-      "cash": 0.0,
-      "shares": 2.51101975391277,
+      "cash": 1825.4809703837325,
+      "shares": 0.0,
       "bench_cash": 0.0,
       "bench_shares": 2.5773394886022363,
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-04"
     },
     {
       "ticker": "QQQ",
       "idea": "Compra quando sfonda verso l'alto",
-      "cash": 1823.8858324705257,
+      "cash": 1824.172503658765,
       "shares": 0.0,
       "bench_cash": 0.0,
       "bench_shares": 2.640835715106104,
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-04"
     },
     {
       "ticker": "FTSEMIB.MI",
       "idea": "Segui la tendenza",
-      "cash": 0.0,
-      "shares": 0.03665010259172278,
+      "cash": 1825.8406932559114,
+      "shares": 0.0,
       "bench_cash": 0.0,
       "bench_shares": 0.03929709945294974,
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-04"
     },
     {
       "ticker": "GC=F",
       "idea": "Compra ci\u00f2 che \u00e8 salito nell'ultimo anno",
-      "cash": 1691.913972534549,
+      "cash": 1692.0469314959237,
       "shares": 0.0,
       "bench_cash": 0.0,
       "bench_shares": 0.4804176515183729,
-      "last_date": "2026-12-03"
+      "last_date": "2026-12-04"
     },
     {
       "ticker": "BTC-USD",
@@ -44,7 +44,7 @@
       "shares": 0.024828844704836,
       "bench_cash": 0.0,
       "bench_shares": 0.023278695571241282,
-      "last_date": "2026-12-02"
+      "last_date": "2026-12-04"
     }
   ]
 }
