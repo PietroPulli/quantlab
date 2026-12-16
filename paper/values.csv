@@ -271,3 +271,5 @@ date,ticker,idea,position,value,bench_value
 2026-12-14,FTSEMIB.MI,Segui la tendenza,0,1797.0797262362064,1935.6965248533984
 2026-12-14,GC=F,Compra ciò che è salito nell'ultimo anno,0,1692.8449047129302,1772.549013957975
 2026-12-14,BTC-USD,Esci quando il mercato ha paura,1,1129.9576947347416,1063.758185737792
+2026-12-15,GC=F,Compra ciò che è salito nell'ultimo anno,0,1692.977936831556,1795.849270056616
+2026-12-15,BTC-USD,Esci quando il mercato ha paura,1,1093.8001960076977,1029.719004071149

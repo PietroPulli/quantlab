@@ -31,11 +31,11 @@
     {
       "ticker": "GC=F",
       "idea": "Compra ci\u00f2 che \u00e8 salito nell'ultimo anno",
-      "cash": 1692.8449047129302,
+      "cash": 1692.977936831556,
       "shares": 0.0,
       "bench_cash": 0.0,
       "bench_shares": 0.4804176515183729,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-15"
     },
     {
       "ticker": "BTC-USD",
@@ -44,7 +44,7 @@
       "shares": 0.02472736899868647,
       "bench_cash": 0.0,
       "bench_shares": 0.023278695571241282,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-15"
     }
   ]
 }
