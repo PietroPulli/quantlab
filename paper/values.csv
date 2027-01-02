@@ -334,3 +334,4 @@ date,ticker,idea,position,value,bench_value
 2026-12-31,QQQ,Compra quando sfonda verso l'alto,0,1826.7545728061446,1749.6065295509186
 2026-12-31,GC=F,Compra ciò che è salito nell'ultimo anno,0,1694.4419803024216,1727.9181437582388
 2026-12-31,BTC-USD,Esci quando il mercato ha paura,1,1219.6326575039,1148.1794664157533
+2027-01-01,BTC-USD,Esci quando il mercato ha paura,1,1170.7382455516888,1102.1495741522112
